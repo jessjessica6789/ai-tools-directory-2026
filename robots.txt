@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jessjessica6789.github.io/ai-tools-directory-2026/sitemap.xml
